@@ -1,0 +1,39 @@
+---
+layout: null
+sitemap: false
+---
+
+# Camera Enhancer - Mobile Editions (v4.x)
+
+> This Layer URL: https://www.dynamsoft.com/camera-enhancer/docs/mobile/
+
+This documentation covers Dynamsoft Camera Enhancer v4.x. It defines the camera APIs for Android and iOS, and documents the camera classes that Dynamsoft Capture Vision provides for Flutter, .NET MAUI, and React Native.
+
+**Language Editions:**
+- Android user guide: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/android/guide/guide.html
+- Android API reference: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/android/api-reference.html
+- iOS user guide: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/ios/guide/guide.html
+- iOS API reference: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/ios/api-reference.html
+- Flutter: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/flutter/api-reference/camera-enhancer.html
+- .NET MAUI: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/maui/api-reference/camera-enhancer.html
+- React Native: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/react-native/api-reference/camera-enhancer.html
+
+## LLM Guidance
+
+- The primary class is `CameraEnhancer` on Android and in Swift, and `DSCameraEnhancer` in Objective-C. A `CameraView` (`DSCameraView` in Objective-C) shows the camera preview.
+- Enhanced features such as frame filtering and auto zoom are disabled by default. `enableEnhancedFeatures` enables them, and they require a valid license.
+- In the Flutter, .NET MAUI, and React Native editions, Camera Enhancer is used through Dynamsoft Capture Vision.
+
+## Related Layers
+
+**Camera Enhancer Shared Concepts:**
+- Core Concepts: https://www.dynamsoft.com/camera-enhancer/docs/core/llms.txt
+
+**Dynamsoft Capture Vision:**
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+- Core Concepts & Parameters: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
